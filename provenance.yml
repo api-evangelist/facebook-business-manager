@@ -14,6 +14,12 @@ artifacts:
   capabilities/facebook-business-manager-capability-edges.yml:
     method: unknown
     evidence: no authorship recorded
+  certification/observations-2026-11-11.jsonl:
+    method: unknown
+    evidence: no authorship recorded
+  certification/status.yml:
+    method: unknown
+    evidence: no authorship recorded
   changelog/facebook-business-manager-changelog.yml:
     method: searched
     evidence: declared in the artifact
@@ -122,8 +128,14 @@ artifacts:
   conventions/facebook-business-manager-conventions.yml:
     method: searched
     evidence: declared in the artifact
+  data-license/facebook-business-manager-data-license.yml:
+    method: harvested
+    evidence: declared in the artifact
   data-model/facebook-business-manager-data-model.yml:
     method: derived
+    evidence: declared in the artifact
+  eligibility/facebook-business-manager-eligibility.yml:
+    method: harvested
     evidence: declared in the artifact
   errors/facebook-business-manager-problem-types.yml:
     method: searched
@@ -242,7 +254,7 @@ artifacts:
   kin/checks-2026-10-23T222754.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
-  kin/checks-2026-11-02T082323.yml:
+  kin/checks-2026-11-06T143934.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
   kin/score-2026-09-23T000603.yml:
@@ -306,6 +318,9 @@ artifacts:
     method: generated
     evidence: Kin Score snapshot written by score.rb
   kin/score-2026-11-02T082323.yml:
+    method: generated
+    evidence: Kin Score snapshot written by score.rb
+  kin/score-2026-11-06T143934.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
   lifecycle/facebook-business-manager-lifecycle.yml:
@@ -502,6 +517,9 @@ artifacts:
   postman/facebook-business-manager-videos-api.postman_collection.json:
     method: derived
     evidence: openapi/facebook-business-manager-videos-api
+  privacy/facebook-business-manager-privacy-policy.yml:
+    method: harvested
+    evidence: declared in the artifact
   rate-limits/facebook-business-manager-rate-limits.yml:
     method: searched
     evidence: declared in the artifact
@@ -540,6 +558,9 @@ artifacts:
     evidence: declared in the artifact
   sla/facebook-business-manager-sla.yml:
     method: generated
+    evidence: declared in the artifact
+  terms/facebook-business-manager-terms-of-service.yml:
+    method: harvested
     evidence: declared in the artifact
   vocabulary/facebook-business-manager-vocabulary.yml:
     method: unknown
